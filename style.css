@@ -31,9 +31,8 @@
 }
 
 html {
-    /* rem is relative to this root size, not to body: scale it by the same
-       ratio as the body text (16px x 18/17) so rem sizes grow with it */
-    font-size: calc(100% * 18 / 17);
+    /* 18px, so that 1rem equals the body text size */
+    font-size: 112.5%;
     scroll-padding-top: calc(var(--nav-h) + 16px);
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
