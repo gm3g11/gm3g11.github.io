@@ -165,11 +165,28 @@ p {
     grid-template-columns: 168px 1fr;
     grid-template-areas:
         "photo head"
-        "photo lead"
-        "photo links";
-    grid-template-rows: auto auto 1fr;
+        "lead lead"
+        "links links";
+    grid-template-rows: auto;
     column-gap: 32px;
     padding: 48px 0 8px;
+}
+
+/* Desktop: photo and name block side by side, centered vertically;
+   the lead sentence and links run full width below. */
+@media (min-width: 641px) {
+    .hero-photo,
+    .hero-head {
+        align-self: center;
+    }
+
+    .hero .role {
+        margin-bottom: 0;
+    }
+
+    .lead {
+        margin-top: 22px;
+    }
 }
 
 .hero-photo {

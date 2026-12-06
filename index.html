@@ -63,12 +63,12 @@
 
         <section class="section" id="about">
             <h2>About</h2>
-            <p>I work at the intersection of computational topology and deep learning. My methods use persistent homology, Reeb graphs, Morse-Smale complexes, and optimal transport to measure structure in medical images and physiological signals, and to build that structure into learning models. In January 2027 I will join the Department of Radiation Oncology at Northwestern University Feinberg School of Medicine, in the group of Dr. Lei Ren. I received my Ph.D. in Computer Science and Engineering from the University of Notre Dame, advised by Danny Z. Chen and Erin W. Chambers.</p>
+            <p>I work at the intersection of computational topology and deep learning. My methods use persistent homology, Reeb graphs, Morse–Smale complexes, and optimal transport to measure structure in medical images and physiological signals, and to build that structure into learning models. In January 2027 I will join the Department of Radiation Oncology at Northwestern University Feinberg School of Medicine, in the group of Dr. Lei Ren. I received my Ph.D. in Computer Science and Engineering from the University of Notre Dame, advised by Danny Z. Chen and Erin W. Chambers.</p>
             <p class="note">Dissertation: <cite>Topology-Enriched Artificial Intelligence for Medical Image Analysis</cite> (University of Notre Dame, 2026).</p>
 
             <h3 class="subhead">Updates</h3>
             <ul class="updates">
-                <li><time datetime="2027-01">Jan 2027</time><span>Joining Northwestern University Feinberg School of Medicine as Research Assistant Professor.</span></li>
+                <li><time datetime="2027-01">Jan 2027</time><span>Joining Northwestern University Feinberg School of Medicine as a Research Assistant Professor.</span></li>
                 <li><time datetime="2026-12">Dec 2026</time><span>Contributed talk on CuPH at the Workshop on Computational Persistence (ComPer 2026).</span></li>
                 <li><time datetime="2026-11">Nov 2026</time><span>Defended my Ph.D. dissertation at Notre Dame.</span></li>
                 <li><time datetime="2026">2026</time><span>Papers at CVPR, ECCV, and NeurIPS; VTRL-Med accepted to WACV 2027.</span></li>
@@ -80,21 +80,21 @@
             <div class="cards">
                 <article class="card">
                     <h3>Topology-enriched representation learning</h3>
-                    <p>Deep networks capture texture and appearance well but often miss shape and connectivity. These methods bring persistent homology into contrastive learning, clustering, transformer backbones, and patch selection, so that models see both.</p>
+                    <p>Deep networks capture texture and appearance well but often miss shape and connectivity. These methods build topological structure, such as persistent homology and merge trees, into contrastive learning, clustering, transformer backbones, and patch selection, so that models see both.</p>
                     <p class="tags">
                         <span class="tag"><a href="publications.html#topocl">TopoCL</a> (CVPR’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#vtrl-med">VTRL-Med</a> (WACV’27)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#topo-swin">TRiST</a> (NeurIPS’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#slidescout">SlideSCOUT</a></span>
                     </p>
                 </article>
                 <article class="card">
                     <h3>Scalable topological computation</h3>
-                    <p>Topological descriptors are costly to compute and hard to compare at scale. I develop GPU algorithms for persistent homology of images, and optimal transport distances for comparing Reeb graphs and Morse-Smale complexes.</p>
+                    <p>Topological descriptors are costly to compute and hard to compare at scale. I develop GPU algorithms for persistent homology of images, and optimal transport distances for comparing Reeb graphs and Morse–Smale complexes.</p>
                     <p class="tags">
                         <span class="tag"><a href="publications.html#cuph">CuPH</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#reeb-gw">Reeb-GW</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#ms-coot">MS-COOT</a></span>
                     </p>
                 </article>
                 <article class="card">
-                    <h3>Agents for medical image analysis</h3>
-                    <p>Choosing the right analysis for a new dataset takes expertise that many labs do not have. These LLM-based agents choose and run the analysis steps and record each decision so that it can be checked.</p>
+                    <h3>LLM agents for image analysis</h3>
+                    <p>Choosing the right analysis for a new dataset takes expertise that many labs do not have. These LLM-based agents choose and run the analysis steps and record each decision so that it can be checked. A related project evaluates image-editing agents step by step.</p>
                     <p class="tags">
                         <span class="tag"><a href="publications.html#topoagent">TopoAgent</a> (ECCV’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#medsegal">MedSegAL-Agent</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#stepcredit">StepCredit</a></span>
                     </p>
@@ -178,7 +178,7 @@
             <div class="cards collab">
                 <article class="card">
                     <h3>Clinicians and biologists</h3>
-                    <p>I am an NIH Early Stage Investigator and am looking for clinical and biology partners for joint proposals. I bring the computational side: topology-based image and signal analysis, GPU methods, and deep learning.</p>
+                    <p>I qualify as an NIH Early Stage Investigator (ESI), and I am looking for clinical and biology partners for joint proposals. I bring the computational side: topology-based image and signal analysis, GPU methods, and deep learning.</p>
                     <h4>Current interests</h4>
                     <ul>
                         <li>Radiation oncology imaging</li>
@@ -187,13 +187,13 @@
                         <li>Brain imaging</li>
                         <li>Live-cell imaging of organelle networks</li>
                     </ul>
-                    <p>Mechanisms I am preparing for include NIH R21 and R01 with clinical co-investigators, and an NIGMS MIRA (R35) for which I am seeking cell biology collaborators.</p>
+                    <p>I am preparing NIH R21 and R01 applications with clinical co-investigators, and an NIGMS MIRA (R35) application, for which I am seeking a cell biology collaborator.</p>
                     <p>If you have data and a question about structure, shape, or connectivity, I would be glad to talk.</p>
                     <a class="btn" href="mailto:gmeng@nd.edu?subject=Collaboration">Email</a>
                 </article>
                 <article class="card">
                     <h3>Students</h3>
-                    <p>I welcome PhD and Master's students who want to work on topology and deep learning for biomedical data. Remote collaboration and co-mentoring with your home advisor work well. Good preparation is solid Python and PyTorch, plus interest in algorithms or topology. Send me a short email with your CV and one paragraph on what you would like to work on.</p>
+                    <p>I welcome Ph.D. and Master's students who want to work on topology and deep learning for biomedical data. Remote collaboration and co-mentoring with your home advisor work well. Good preparation is solid Python and PyTorch, plus interest in algorithms or topology. Send me a short email with your CV and one paragraph on what you would like to work on.</p>
                     <a class="btn" href="mailto:gmeng@nd.edu?subject=Prospective%20student">Email</a>
                 </article>
             </div>
