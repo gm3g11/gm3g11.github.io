@@ -13,3 +13,6 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+
+# Local paper PDFs (source for thumbnails, not published)
+papers/

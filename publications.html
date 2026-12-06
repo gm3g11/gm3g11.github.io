@@ -1,132 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publications - Guangyu Meng</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Publications | Guangyu Meng</title>
+    <meta name="description" content="Publications of Guangyu Meng on topology-enriched deep learning, scalable topological computation, and agents for medical image analysis.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://gm3g11.github.io/publications.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Publications | Guangyu Meng">
+    <meta property="og:description" content="Publications of Guangyu Meng on topology-enriched deep learning, scalable topological computation, and agents for medical image analysis.">
+    <meta property="og:url" content="https://gm3g11.github.io/publications.html">
+    <meta property="og:image" content="https://gm3g11.github.io/photo.jpg">
+    <meta property="og:image:alt" content="Portrait of Guangyu Meng">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="nav-name">Guangyu Meng</a>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-nav">
+        <nav class="wrap" aria-label="Main">
+            <a class="brand" href="index.html">Guangyu Meng</a>
             <ul class="nav-links">
-                <li><a href="index.html">About</a></li>
-                <li><a href="publications.html" class="active">Publications</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#research">Research</a></li>
+                <li><a href="publications.html" aria-current="page">Publications</a></li>
+                <li><a href="index.html#collaborate">Collaborate</a></li>
                 <li><a href="cv.html">CV</a></li>
             </ul>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <div class="container">
-        <div class="page-header">
+    <main id="main" class="wrap">
+
+        <div class="page-head">
             <h1>Publications</h1>
-            <p class="subtitle">For the most up-to-date list, please see my
-  <a href="https://scholar.google.com/citations?hl=en&user=yG4ZrN8AAAAJ"
-     target="_blank" rel="noopener noreferrer">
-    Google Scholar profile
-  </a>
-</p>
+            <p>For the most up-to-date list, please see my <a href="https://scholar.google.com/citations?hl=en&amp;user=yG4ZrN8AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
         </div>
 
-        <section>
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Journal Articles</h2>
+        <!-- ============ Conference Papers ============ -->
+        <section class="section">
+            <h2>Conference Papers</h2>
 
-            <article class="publication">
-                <h3>Psychology-based Unified Dynamic Framework for Curriculum Learning</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Qingkai Zeng, John P. Lalor, Hong Yu</p>
-                <p class="venue">Computational Linguistics Journal, 2025</p>
-                <p>A psychology-based curriculum learning framework that applies Item Response Theory to artificial crowds for model-independent difficulty quantification. Demonstrated effectiveness on both classification and generation tasks, achieving 69.68% faster training and 75.48% speedup over state-of-the-art methods on large language model fine-tuning.</p>
-                <div class="links">
-                    <a href="https://arxiv.org/abs/2408.05326" target="_blank">[arXiv]</a>
-                    <a href="https://github.com/nd-ball/cl-irt/tree/guangyu" target="_blank">[Code]</a>
+            <article class="pub" id="vtrl-med">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">WACV 2027</span>
+                    <img src="img/vtrl-med.png" alt="VTRL-Med paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.32884" target="_blank" rel="noopener noreferrer">VTRL-Med: Progressive Visual Refinement with Topology-Guided Regularization for Medical Image Clustering</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Peixian Liang, John P. Lalor, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">WACV 2027</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2610.32884" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">Label-free clustering of medical images that refines visual features in stages under a topology-guided regularizer.</p>
                 </div>
             </article>
 
-            <article class="publication">
-                <h3>Cell Instance Segmentation: The Devil Is in the Boundaries</h3>
-                <p class="authors">Peixian Liang, Yifan Ding, Yizhe Zhang, Jianxu Chen, Hao Zheng, Hongxiao Wang, Yejia Zhang, <strong>Guangyu Meng</strong>, Tim Weninger, Michael Niemier, X. Sharon Hu, Danny Z. Chen</p>
-                <p class="venue">IEEE Transactions on Medical Imaging (TMI), 2025</p>
-                <p>Ceb, a boundary-aware approach to cell instance segmentation that clusters foreground pixels by classifying cell boundaries instead of relying on pixel-wise objectives, which often discard geometric properties such as shape, curvature, and convexity. Starting from semantic segmentation probability maps, Ceb generates candidate boundaries with a revised Watershed algorithm, encodes each as a novel "boundary signature," and trains a lightweight CNN to separate true from false boundaries; a temporal-consistency extension further improves performance on cell video datasets. Across six public datasets, Ceb consistently outperforms existing foreground pixel-clustering methods and is competitive with or better than state-of-the-art cell instance segmentation methods.</p>
-                <div class="links">
-                    <a href="https://arxiv.org/abs/2510.09848" target="_blank">[arXiv]</a>
-                    <a href="https://ieeexplore.ieee.org/document/11202494" target="_blank">[DOI]</a>
-                    <a href="https://github.com/pxliang/Ceb" target="_blank">[Code]</a>
+            <article class="pub" id="topo-swin">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">NeurIPS 2026</span>
+                    <img src="img/topo-swin.png" alt="TRiST paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://openreview.net/forum?id=AcOoZ44WpN" target="_blank" rel="noopener noreferrer">TRiST: Topology-Reinforced Swin Transformer for Medical Image Analysis</a></h3>
+                    <p class="authors">Pengfei Gu, Huimin Li, <b>Guangyu Meng</b>, Hao Zheng, Haoteng Tang, Bin Fu, Danny Z. Chen</p>
+                    <p><span class="badge">NeurIPS 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2611.07431" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://openreview.net/forum?id=AcOoZ44WpN" target="_blank" rel="noopener noreferrer">OpenReview</a></p>
+                    <p class="summary">Integrates topological features into the Swin Transformer for medical image analysis.</p>
                 </div>
             </article>
 
-            <article class="publication">
-                <h3>Efficient Approximation of Earth Mover's Distance Based on Nearest Neighbor Search</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Ruyu Zhou, Liu Liu, Peixian Liang, Fang Liu, Danny Z. Chen, Michael Niemier, X. Sharon Hu</p>
-                <p class="venue">IEEE Transactions on Multimedia (TMM), 2025</p>
-                <p>A GPU-accelerated Nearest Neighbor Search approximation algorithm achieving 44× to 135× speedup over exact Earth Mover's Distance computation while maintaining superior accuracy (91.88% on 20news, 93.24% on Amazon reviews). Includes comprehensive theoretical analysis of time complexity and error bounds, enabling scalable optimal transport for large-scale computer vision applications.</p>
-                <div class="links">
-                    <a href="https://arxiv.org/abs/2401.07378" target="_blank">[arXiv]</a>
-                    <a href="https://github.com/gm3g11/NNS-EMD" target="_blank">[Code]</a>
+            <article class="pub" id="topoagent">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">ECCV 2026</span>
+                    <img src="img/topoagent.png" alt="TopoAgent paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.29763" target="_blank" rel="noopener noreferrer">TopoAgent: An Agentic Framework for Automated Topology Learning in Medical Imaging</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Xueyang Li, Yiyu Shi, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">ECCV 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2606.29763" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1007/978-3-032-37032-7_17" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/gm3g11/TopoAgent" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">An LLM agent that selects and runs topological descriptors for a given medical imaging task.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="topocl">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">CVPR 2026</span>
+                    <img src="img/topocl.png" alt="TopoCL paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.14647" target="_blank" rel="noopener noreferrer">TopoCL: Topological Contrastive Learning for Medical Imaging</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Peixian Liang, John P. Lalor, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">CVPR 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2603.14647" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">Adds persistent homology to contrastive pretraining so that learned features reflect image topology as well as appearance.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="traffic">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">SDM 2022</span>
+                    <img src="img/traffic.png" alt="Traffic accident forecasting paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://epubs.siam.org/doi/10.1137/1.9781611977172.12" target="_blank" rel="noopener noreferrer">Early Forecasting of the Impact of Traffic Accidents Using a Single Shot Observation</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Qisheng Jiang, Kaiqun Fu, Beiyu Lin, Chang-Tien Lu, Zhiqian Chen</p>
+                    <p><span class="badge">SDM 2022</span></p>
+                    <p class="links"><a href="https://epubs.siam.org/doi/10.1137/1.9781611977172.12" target="_blank" rel="noopener noreferrer">Paper</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/gm3g11/AGWN" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">Forecasts the impact of a traffic accident from a single early observation.</p>
                 </div>
             </article>
         </section>
 
-        <section style="margin-top: 3rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Conference Papers</h2>
+        <!-- ============ Journal Articles ============ -->
+        <section class="section">
+            <h2>Journal Articles</h2>
 
-            <article class="publication">
-                <h3>TopoAgent: An Agentic Framework for Automated Topology Learning in Medical Imaging</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Pengfei Gu, Xueyang Li, Yiyu Shi, Erin W. Chambers, Danny Z. Chen</p>
-                <p class="venue">European Conference on Computer Vision (ECCV), 2026</p>
-                <p>The first LLM-based agentic framework for automated topological descriptor selection in medical imaging. Operating through a Perception-Reasoning-Action-Reflection loop with 21 domain-specific tools and dual memory, TopoAgent selects from 15 topological descriptors, configures parameters, and returns features with a full reasoning trace. On TopoBenchmark (113,182 samples, 5 morphological categories), it achieves 68.21% balanced accuracy, outperforming the strongest baseline by 9.32% and general-purpose LLMs by over 21%.</p>
-            </article>
-
-            <article class="publication">
-                <h3>TopoCL: Topology-Enhanced Contrastive Learning for Medical Image Analysis</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Pengfei Gu, John P. Lalor, Peixian Liang, Erin W. Chambers, Danny Z. Chen</p>
-                <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
-                <p>A universal framework that demonstrates consistent accuracy improvements averaging +3.26% with strong statistical significance (80% of comparisons with p<0.001) across five state-of-the-art contrastive learning methods (SimCLR, MoCo-v3, BYOL, DINO, and Barlow Twins) on five medical imaging datasets. Features topology-aware augmentations, a Hierarchical Topology Encoder, and an adaptive mixture-of-experts fusion module.</p>
-            </article>
-
-            <article class="publication">
-                <h3>Early Forecasting of the Impact of Traffic Accidents Using a Single Shot Observation</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Qisheng Jiang, Kaiqun Fu, Beiyu Lin, Chang-Tien Lu, Zhiqian Chen</p>
-                <p class="venue">SIAM International Conference on Data Mining (SDM), 2022</p>
-                <p>Novel graph-based approach for predicting traffic accident impact using single snapshot observations, leveraging abrupt signal modeling in graph neural networks.</p>
-                <div class="links">
-                    <a href="https://epubs.siam.org/doi/10.1137/1.9781611977172.12" target="_blank">[Paper]</a>
-                    <a href="https://github.com/gm3g11/AGWN" target="_blank">[Code]</a>
+            <article class="pub" id="pudf">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">Comput. Linguist. 2026</span>
+                    <img src="img/pudf.png" alt="PUDF curriculum learning paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
                 </div>
-            </article>
-        </section>
-        <section style="margin-top: 3rem;">
-            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Under Review</h2>
-
-            <article class="publication">
-                <h3>VTRL-Med: Vision-Topology Reinforced Learning for Medical Image Clustering</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Pengfei Gu, John P. Lalor, Peixian Liang, Erin W. Chambers, Danny Z. Chen</p>
-                <p class="venue">Under review at WACV 2027</p>
-                <p>A novel visual-structural and topology-aware framework that achieves state-of-the-art performance with 81.51% average accuracy across 13 medical benchmarks, representing a 4.48% improvement over existing baselines while nearly matching supervised methods in a fully unsupervised setting. The framework adapts SAM with mask-based structural priors and persistent homology features to enable anatomically consistent clustering.</p>
-            </article>
-
-            <article class="publication">
-                <h3>Provably Stable Reeb Graph Comparison via Gromov-Wasserstein Distance</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Erin W. Chambers</p>
-                <p class="venue">Under review at Journal of Applied and Computational Topology</p>
-                <p>A stable algorithmic framework for comparing Reeb graphs using Gromov-Wasserstein distance with persistence images, accompanied by rigorous theoretical stability proofs under scalar field perturbations. This work provides theoretical guarantees for topological shape analysis and comparison in computational geometry applications.</p>
-                <div class="links">
-                    <a href="https://arxiv.org/abs/2507.01171" target="_blank">[arXiv]</a>
-                    <a href="https://github.com/gm3g11/Gromov-Wasserstein-distance-on-Reeb-graphs" target="_blank">[Code]</a>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2408.05326" target="_blank" rel="noopener noreferrer">A Psychology-based Unified Dynamic Framework for Curriculum Learning</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Qingkai Zeng, John P. Lalor, Hong Yu</p>
+                    <p><span class="badge">Computational Linguistics 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2408.05326" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1162/COLI.a.584" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/nd-ball/cl-irt" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">Curriculum learning for language model fine-tuning that estimates example difficulty and model ability with item response theory.</p>
                 </div>
             </article>
 
-            <article class="publication">
-                <h3>MS-COOT: Comparing Morse-Smale Complexes with Co-Optimal Transport</h3>
-                <p class="authors"><strong>Guangyu Meng</strong>, Mingzhe Li, Erin W. Chambers</p>
-                <p class="venue">Under review at IEEE Transactions on Visualization and Computer Graphics (TVCG)</p>
-                <p>A framework for comparing Morse-Smale complexes by representing them as attributed hypergraphs and applying co-optimal transport with a type-aware penalty to jointly align critical points and their connectivity. Evaluated on scientific visualization datasets including Vortex Street, Ionization Front, Heated Cylinder, and Viscous Finger, enabling structure-aware comparison of scalar field topology.</p>
+            <article class="pub" id="cell-seg">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">TMI 2026</span>
+                    <img src="img/cell-seg.png" alt="Cell Instance Segmentation paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2510.09848" target="_blank" rel="noopener noreferrer">Cell Instance Segmentation: The Devil Is in the Boundaries</a></h3>
+                    <p class="authors">Peixian Liang, Yifan Ding, Yizhe Zhang, Jianxu Chen, Hao Zheng, Hongxiao Wang, Yejia Zhang, <b>Guangyu Meng</b>, Tim Weninger, Michael Niemier, X. Sharon Hu, Danny Z. Chen</p>
+                    <p><span class="badge">IEEE TMI 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2510.09848" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1109/TMI.2025.3621093" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/pxliang/Ceb" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">Cell instance segmentation with explicit attention to cell boundaries.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="nns-emd">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">TMM 2026</span>
+                    <img src="img/nns-emd.png" alt="NNS-EMD paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2401.07378" target="_blank" rel="noopener noreferrer">Efficient Approximation of Earth Mover's Distance Based on Nearest Neighbor Search</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Ruyu Zhou, Liu Liu, Peixian Liang, Fang Liu, Danny Z. Chen, Michael Niemier, X. Sharon Hu</p>
+                    <p><span class="badge">IEEE TMM 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2401.07378" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1109/TMM.2025.3623529" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/gm3g11/NNS-EMD" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">A fast approximation of Earth Mover's Distance based on nearest neighbor search.</p>
+                </div>
             </article>
         </section>
-    </div>
 
-    <footer>
-        <p>&copy; 2026 Guangyu Meng. All rights reserved.</p>
+        <!-- ============ Under Review and Preprints ============ -->
+        <section class="section">
+            <h2>Under Review and Preprints</h2>
+
+            <article class="pub" id="medsegal">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">Under review</span>
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title">MedSegAL-Agent: Benchmark-Grounded Active Learning for Medical Image Segmentation</h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Hao Zheng, Yifan Xu, Pengfei Gu, John P. Lalor, Claudia Qian Chen, Lei Ren, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge pending">Under review</span></p>
+                    <p class="summary">An LLM agent that chooses active learning strategies for medical image segmentation.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="slidescout">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">Under review</span>
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title">SlideSCOUT: Structure-Aware Coverage Under Tight Budgets for Whole-Slide Image Analysis</h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Hao Zheng, Pengfei Gu, John P. Lalor, Claudia Qian Chen, Lei Ren, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge pending">Under review</span></p>
+                    <p class="summary">Selects informative patches from whole-slide images at low magnification, before the expensive encoder is run.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="stepcredit">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">Under review</span>
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title">StepCredit: Step-Level Evaluation of Self-Refining and Self-Improving Agents for Affective Image Manipulation</h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Claudia Qian Chen, Mingzhou Ding, Andreas Keil, Lin Gu, Ruogu Fang</p>
+                    <p><span class="badge pending">Under review</span></p>
+                    <p class="summary">Step-level evaluation of self-refining image-editing agents on affective image manipulation.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="reeb-gw">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">JACT</span>
+                    <img src="img/reeb-gw.png" alt="Reeb graph Gromov-Wasserstein paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2507.01171" target="_blank" rel="noopener noreferrer">Reeb Graph Comparison via the Gromov-Wasserstein Distance</a></h3>
+                    <p class="authors">Erin W. Chambers, <b>Guangyu Meng</b> (alphabetical)</p>
+                    <p><span class="badge pending">Under review at JACT</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2507.01171" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/gm3g11/Gromov-Wasserstein-distance-on-Reeb-graphs" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">A distance for comparing Reeb graphs based on Gromov-Wasserstein optimal transport.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="ms-coot">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">TVCG</span>
+                    <img src="img/ms-coot.png" alt="MS-COOT paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.08258" target="_blank" rel="noopener noreferrer">MS-COOT: Comparing Morse-Smale Complexes with Co-Optimal Transport</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Mingzhe Li, Erin W. Chambers</p>
+                    <p><span class="badge pending">Under review at IEEE TVCG</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2606.08258" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">An optimal transport distance for comparing Morse-Smale complexes of scalar fields.</p>
+                </div>
+            </article>
+
+            <article class="pub" id="cuph">
+                <div class="thumb pending">
+                    <span class="ph" aria-hidden="true">Preprint</span>
+                    <img src="img/cuph.png" alt="CuPH paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.01078" target="_blank" rel="noopener noreferrer">CuPH: Parallel Cubical Persistent Homology via Level-Synchronous Component Tracking</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge pending">Preprint</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2611.01078" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">A GPU algorithm for cubical persistent homology of 2D images.</p>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; 2026 Guangyu Meng</p>
+        </div>
     </footer>
 </body>
 </html>

@@ -1,62 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guangyu Meng - Academic Website</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guangyu Meng, Ph.D.</title>
+    <meta name="description" content="Guangyu Meng, Ph.D. Incoming Research Assistant Professor, Department of Radiation Oncology, Northwestern University Feinberg School of Medicine. Topology-enriched AI for biomedical images and signals.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://gm3g11.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Guangyu Meng, Ph.D.">
+    <meta property="og:description" content="Incoming Research Assistant Professor, Department of Radiation Oncology, Northwestern University Feinberg School of Medicine. Topology-enriched AI for biomedical images and signals.">
+    <meta property="og:url" content="https://gm3g11.github.io/">
+    <meta property="og:image" content="https://gm3g11.github.io/photo.jpg">
+    <meta property="og:image:alt" content="Portrait of Guangyu Meng">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&amp;display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="nav-name">Guangyu Meng</a>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-nav">
+        <nav class="wrap" aria-label="Main">
+            <a class="brand" href="index.html">Guangyu Meng</a>
             <ul class="nav-links">
-                <li><a href="index.html" class="active">About</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#research">Research</a></li>
                 <li><a href="publications.html">Publications</a></li>
+                <li><a href="index.html#collaborate">Collaborate</a></li>
                 <li><a href="cv.html">CV</a></li>
             </ul>
-        </div>
-    </nav>
-    <div class="container">
-        <section class="bio-section">
-            <div>
-                <img src="photo.jpg" alt="Guangyu Meng" class="profile-image">
-            </div>
-            <div class="bio-content">
-                <h1>Guangyu Meng</h1>
-                <p class="subtitle">PhD Candidate in Computer Science | University of Notre Dame</p>
-                <h2>About Me</h2>
-                <p>
-                    I am a PhD candidate in Computer Science at the University of Notre Dame, working under the supervision of Prof. Erin W. Chambers and Prof. Danny Z. Chen. My research integrates topological data analysis (TDA) with deep learning for medical image analysis, organized around three themes: (1) embedding persistent homology into self-supervised and unsupervised learning for structurally aware representations, (2) building scalable computational infrastructure including GPU-accelerated persistent homology and optimal transport-based comparison of topological summaries, and (3) combining neural networks with symbolic reasoning via LLM-based agentic frameworks for automated topological analysis. I also develop curriculum learning methods for efficient LLM fine-tuning. My long-term goal is trustworthy, auditable AI that characterizes biological structure from cells to whole organisms.
+        </nav>
+    </header>
+
+    <main id="main" class="wrap">
+
+        <section class="hero" aria-label="Introduction">
+            <img class="hero-photo" src="photo.jpg" alt="Portrait of Guangyu Meng" width="168" height="168">
+            <div class="hero-head">
+                <h1>Guangyu Meng, Ph.D.</h1>
+                <p class="role">
+                    <span class="role-title">Incoming Research Assistant Professor</span><br>
+                    Department of Radiation Oncology<br>
+                    Northwestern University Feinberg School of Medicine<br>
+                    (starting January 2027)
                 </p>
-                <h2>Research Interests</h2>
-                <ul>
-                    <li>Topological Data Analysis for Medical Image Analysis</li>
-                    <li>Self-Supervised and Unsupervised Deep Learning</li>
-                    <li>GPU-Accelerated Topological Computation</li>
-                    <li>Optimal Transport and Computational Geometry</li>
-                    <li>LLM-Based Agentic Frameworks and Neuro-Symbolic Reasoning</li>
-                    <li>Curriculum Learning for Large Language Models</li>
-                </ul>
+            </div>
+            <p class="lead">I develop topology-enriched AI: methods that make the shape and connectivity of biomedical images and signals measurable, and that put those measurements inside deep learning models.</p>
+            <div class="hero-links">
+                <div class="btn-row">
+                    <a class="btn" href="mailto:gmeng@nd.edu">Email</a>
+                    <a class="btn" href="https://scholar.google.com/citations?user=yG4ZrN8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+                    <a class="btn" href="https://github.com/gm3g11" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="btn" href="guangyu_meng_cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+                </div>
+                <p class="contact-line">gmeng@nd.edu <span aria-hidden="true">·</span> <a href="https://linkedin.com/in/guangyumeng" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
             </div>
         </section>
-        <section class="contact-info">
-            <h3>Contact Information</h3>
-            <p><strong>Email:</strong> <a href="mailto:gmeng@nd.edu">gmeng@nd.edu</a></p>
-            <p><strong>Office:</strong> Department of Computer Science and Engineering, University of Notre Dame</p>
-            <p><strong>Address:</strong> Notre Dame, IN 46556</p>
-            <p>
-                <strong>Links:</strong>
-                <a href="https://scholar.google.com/citations?user=yG4ZrN8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
-  Google Scholar
-</a> |
-                <a href="https://github.com/gm3g11" target="_blank" rel="noopener noreferrer">GitHub</a> |
-                <a href="https://linkedin.com/in/guangyumeng" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </p>
+
+        <section class="section" id="about">
+            <h2>About</h2>
+            <p>I work at the intersection of computational topology and deep learning. My methods use persistent homology, Reeb graphs, Morse-Smale complexes, and optimal transport to measure structure in medical images and physiological signals, and to build that structure into learning models. In January 2027 I will join the Department of Radiation Oncology at Northwestern University Feinberg School of Medicine, in the group of Dr. Lei Ren. I received my Ph.D. in Computer Science and Engineering from the University of Notre Dame, advised by Danny Z. Chen and Erin W. Chambers.</p>
+            <p class="note">Dissertation: <cite>Topology-Enriched Artificial Intelligence for Medical Image Analysis</cite> (University of Notre Dame, 2026).</p>
+
+            <h3 class="subhead">Updates</h3>
+            <ul class="updates">
+                <li><time datetime="2027-01">Jan 2027</time><span>Joining Northwestern University Feinberg School of Medicine as Research Assistant Professor.</span></li>
+                <li><time datetime="2026-12">Dec 2026</time><span>Contributed talk on CuPH at the Workshop on Computational Persistence (ComPer 2026).</span></li>
+                <li><time datetime="2026-11">Nov 2026</time><span>Defended my Ph.D. dissertation at Notre Dame.</span></li>
+                <li><time datetime="2026">2026</time><span>Papers at CVPR, ECCV, and NeurIPS; VTRL-Med accepted to WACV 2027.</span></li>
+            </ul>
         </section>
-    </div>
-    <footer>
-        <p>&copy; 2026 Guangyu Meng. All rights reserved.</p>
+
+        <section class="section" id="research">
+            <h2>Research</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Topology-enriched representation learning</h3>
+                    <p>Deep networks capture texture and appearance well but often miss shape and connectivity. These methods bring persistent homology into contrastive learning, clustering, transformer backbones, and patch selection, so that models see both.</p>
+                    <p class="tags">
+                        <span class="tag"><a href="publications.html#topocl">TopoCL</a> (CVPR’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#vtrl-med">VTRL-Med</a> (WACV’27)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#topo-swin">TRiST</a> (NeurIPS’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#slidescout">SlideSCOUT</a></span>
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>Scalable topological computation</h3>
+                    <p>Topological descriptors are costly to compute and hard to compare at scale. I develop GPU algorithms for persistent homology of images, and optimal transport distances for comparing Reeb graphs and Morse-Smale complexes.</p>
+                    <p class="tags">
+                        <span class="tag"><a href="publications.html#cuph">CuPH</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#reeb-gw">Reeb-GW</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#ms-coot">MS-COOT</a></span>
+                    </p>
+                </article>
+                <article class="card">
+                    <h3>Agents for medical image analysis</h3>
+                    <p>Choosing the right analysis for a new dataset takes expertise that many labs do not have. These LLM-based agents choose and run the analysis steps and record each decision so that it can be checked.</p>
+                    <p class="tags">
+                        <span class="tag"><a href="publications.html#topoagent">TopoAgent</a> (ECCV’26)</span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#medsegal">MedSegAL-Agent</a></span> <span class="sep" aria-hidden="true">·</span> <span class="tag"><a href="publications.html#stepcredit">StepCredit</a></span>
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="publications">
+            <h2>Selected Publications</h2>
+
+            <article class="pub">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">CVPR 2026</span>
+                    <img src="img/topocl.png" alt="TopoCL paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.14647" target="_blank" rel="noopener noreferrer">TopoCL: Topological Contrastive Learning for Medical Imaging</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Peixian Liang, John P. Lalor, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">CVPR 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2603.14647" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">Adds persistent homology to contrastive pretraining so that learned features reflect image topology as well as appearance.</p>
+                </div>
+            </article>
+
+            <article class="pub">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">ECCV 2026</span>
+                    <img src="img/topoagent.png" alt="TopoAgent paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.29763" target="_blank" rel="noopener noreferrer">TopoAgent: An Agentic Framework for Automated Topology Learning in Medical Imaging</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Xueyang Li, Yiyu Shi, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">ECCV 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2606.29763" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1007/978-3-032-37032-7_17" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/gm3g11/TopoAgent" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">An LLM agent that selects and runs topological descriptors for a given medical imaging task.</p>
+                </div>
+            </article>
+
+            <article class="pub">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">WACV 2027</span>
+                    <img src="img/vtrl-med.png" alt="VTRL-Med paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.32884" target="_blank" rel="noopener noreferrer">VTRL-Med: Progressive Visual Refinement with Topology-Guided Regularization for Medical Image Clustering</a></h3>
+                    <p class="authors"><b>Guangyu Meng</b>, Pengfei Gu, Peixian Liang, John P. Lalor, Erin W. Chambers, Danny Z. Chen</p>
+                    <p><span class="badge">WACV 2027</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2610.32884" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+                    <p class="summary">Label-free clustering of medical images that refines visual features in stages under a topology-guided regularizer.</p>
+                </div>
+            </article>
+
+            <article class="pub">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">NeurIPS 2026</span>
+                    <img src="img/topo-swin.png" alt="TRiST paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://openreview.net/forum?id=AcOoZ44WpN" target="_blank" rel="noopener noreferrer">TRiST: Topology-Reinforced Swin Transformer for Medical Image Analysis</a></h3>
+                    <p class="authors">Pengfei Gu, Huimin Li, <b>Guangyu Meng</b>, Hao Zheng, Haoteng Tang, Bin Fu, Danny Z. Chen</p>
+                    <p><span class="badge">NeurIPS 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2611.07431" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://openreview.net/forum?id=AcOoZ44WpN" target="_blank" rel="noopener noreferrer">OpenReview</a></p>
+                    <p class="summary">Integrates topological features into the Swin Transformer for medical image analysis.</p>
+                </div>
+            </article>
+
+            <article class="pub">
+                <div class="thumb">
+                    <span class="ph" aria-hidden="true">TMI 2026</span>
+                    <img src="img/cell-seg.png" alt="Cell Instance Segmentation paper figure" width="180" height="120" loading="lazy" decoding="async" onerror="this.remove()">
+                </div>
+                <div class="pub-body">
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2510.09848" target="_blank" rel="noopener noreferrer">Cell Instance Segmentation: The Devil Is in the Boundaries</a></h3>
+                    <p class="authors">Peixian Liang, Yifan Ding, Yizhe Zhang, Jianxu Chen, Hao Zheng, Hongxiao Wang, Yejia Zhang, <b>Guangyu Meng</b>, Tim Weninger, Michael Niemier, X. Sharon Hu, Danny Z. Chen</p>
+                    <p><span class="badge">IEEE TMI 2026</span></p>
+                    <p class="links"><a href="https://arxiv.org/abs/2510.09848" target="_blank" rel="noopener noreferrer">arXiv</a><span class="sep" aria-hidden="true">/</span><a href="https://doi.org/10.1109/TMI.2025.3621093" target="_blank" rel="noopener noreferrer">DOI</a><span class="sep" aria-hidden="true">/</span><a href="https://github.com/pxliang/Ceb" target="_blank" rel="noopener noreferrer">Code</a></p>
+                    <p class="summary">Cell instance segmentation with explicit attention to cell boundaries.</p>
+                </div>
+            </article>
+
+            <p class="more"><a href="publications.html">Full publication list →</a></p>
+        </section>
+
+        <section class="section" id="collaborate">
+            <h2>Collaborate</h2>
+            <div class="cards collab">
+                <article class="card">
+                    <h3>Clinicians and biologists</h3>
+                    <p>I am an NIH Early Stage Investigator and am looking for clinical and biology partners for joint proposals. I bring the computational side: topology-based image and signal analysis, GPU methods, and deep learning. Current interests include radiation oncology imaging, cardiac signals (ECG), digital pathology, brain imaging, and live-cell imaging of organelle networks. Mechanisms I am preparing for include NIH R21 and R01 with clinical co-investigators, and an NIGMS MIRA (R35) for which I am seeking cell biology collaborators. If you have data and a question about structure, shape, or connectivity, I would be glad to talk.</p>
+                    <a class="btn" href="mailto:gmeng@nd.edu?subject=Collaboration">Email</a>
+                </article>
+                <article class="card">
+                    <h3>Students</h3>
+                    <p>I welcome PhD and Master's students who want to work on topology and deep learning for biomedical data. Remote collaboration and co-mentoring with your home advisor work well. Good preparation is solid Python and PyTorch, plus interest in algorithms or topology. Send me a short email with your CV and one paragraph on what you would like to work on.</p>
+                    <a class="btn" href="mailto:gmeng@nd.edu?subject=Prospective%20student">Email</a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; 2026 Guangyu Meng</p>
+        </div>
     </footer>
 </body>
 </html>
