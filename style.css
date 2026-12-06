@@ -394,23 +394,9 @@ a.thumb:hover {
     object-fit: contain;
 }
 
-/* Entries without a figure: a 300 x 170 block */
-.thumb.pending {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    aspect-ratio: 300 / 170;
-    padding: 0 10px;
-    text-align: center;
-    background: var(--pending-bg);
-}
-
-.thumb .ph {
-    font-family: var(--serif);
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.25;
-    color: var(--pending-text);
+/* Entries without a figure: text only, full row width */
+.pub.no-thumb {
+    grid-template-columns: 1fr;
 }
 
 .pub-body > * {
