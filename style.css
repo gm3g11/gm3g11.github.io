@@ -15,7 +15,7 @@
 
     --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
     --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --measure: 760px;
+    --measure: 820px;
     --gutter: 24px;
     --nav-h: 57px;
 
@@ -31,6 +31,9 @@
 }
 
 html {
+    /* rem is relative to this root size, not to body: scale it by the same
+       ratio as the body text (16px x 18/17) so rem sizes grow with it */
+    font-size: calc(100% * 18 / 17);
     scroll-padding-top: calc(var(--nav-h) + 16px);
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
@@ -39,7 +42,7 @@ html {
 body {
     margin: 0;
     font-family: var(--sans);
-    font-size: 17px;
+    font-size: 18px;
     line-height: 1.6;
     color: var(--text);
     background: var(--bg);
@@ -523,8 +526,12 @@ a.thumb:hover {
         --nav-h: 84px;
     }
 
+    html {
+        font-size: calc(100% * 17 / 16);
+    }
+
     body {
-        font-size: 16px;
+        font-size: 17px;
     }
 
     .site-nav .wrap {
@@ -536,8 +543,13 @@ a.thumb:hover {
         padding-bottom: 4px;
     }
 
+    /* all five links on one row at 390px */
     .nav-links {
-        gap: 2px 16px;
+        gap: 2px 12px;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
     }
 
     .btn {
@@ -560,8 +572,9 @@ a.thumb:hover {
         height: 96px;
     }
 
+    /* keeps "Guangyu Meng, Ph.D." on one line at 390px */
     .hero h1 {
-        font-size: 1.55rem;
+        font-size: 1.45rem;
     }
 
     .role {
