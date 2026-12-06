@@ -82,6 +82,32 @@ p {
     margin: 0 0 1em;
 }
 
+/* Line breaking: even line lengths in headings and paper titles,
+   no lone last word in body text */
+h1,
+h2,
+h3,
+.pub-title {
+    text-wrap: balance;
+}
+
+p,
+li {
+    text-wrap: pretty;
+}
+
+/* author lists are names, not prose: plain wrapping, so that pretty
+   does not push a first name to the end of a line */
+.authors {
+    text-wrap: wrap;
+}
+
+/* Names joined by an en dash (Morse–Smale, Gromov–Wasserstein) and the
+   two halves of the school name never break inside */
+.nowrap {
+    white-space: nowrap;
+}
+
 .wrap {
     max-width: calc(var(--measure) + 2 * var(--gutter));
     margin: 0 auto;
@@ -334,7 +360,7 @@ p {
     margin-bottom: 12px;
 }
 
-.tags {
+.card .tags {
     margin: 0;
     padding-top: 10px;
     font-size: 0.95rem;
@@ -348,10 +374,6 @@ p {
 
 .tags .tag {
     white-space: nowrap;
-}
-
-.collab {
-    grid-template-columns: 1fr 1fr;
 }
 
 .collab .card {
@@ -381,7 +403,6 @@ p {
 
 .collab .btn {
     align-self: flex-start;
-    margin-top: auto;
 }
 
 /* Publications */
@@ -550,25 +571,28 @@ a.thumb:hover {
         padding: 5px 12px;
     }
 
+    /* photo on its own row, left aligned; name block full width below */
     .hero {
-        grid-template-columns: 96px 1fr;
+        grid-template-columns: 1fr;
         grid-template-areas:
-            "photo head"
-            "lead lead"
-            "links links";
+            "photo"
+            "head"
+            "lead"
+            "links";
         grid-template-rows: auto;
-        column-gap: 16px;
         padding-top: 28px;
     }
 
     .hero-photo {
+        justify-self: start;
         width: 96px;
         height: 96px;
+        margin-bottom: 16px;
     }
 
-    /* keeps "Guangyu Meng, Ph.D." on one line at 390px */
+    /* keeps "Guangyu Meng, Ph.D." on one line at 360px */
     .hero h1 {
-        font-size: 1.45rem;
+        font-size: 1.7rem;
     }
 
     .role {
@@ -588,8 +612,13 @@ a.thumb:hover {
         padding: 16px 18px;
     }
 
-    .collab {
-        grid-template-columns: 1fr;
+    /* tags separated by space only, so no dot is left at a line end */
+    .tags .sep {
+        display: none;
+    }
+
+    .tags .tag {
+        margin-right: 0.45em;
     }
 
     .pub {
